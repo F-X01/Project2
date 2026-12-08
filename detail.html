@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study | Our Creative Portfolio</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="container">
+        <nav class="navbar md:navbar-expand site-navbar" aria-label="Main navigation">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    Our Creative Portfolio
+                </a>
+
+                <button class="btn-icon navbar-toggler" type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#site-menu"
+                    aria-controls="site-menu"
+                    aria-expanded="false"
+                    aria-label="Open menu">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end" id="site-menu" aria-labelledby="menu-title">
+                    <div class="drawer-header">
+                        <span class="drawer-title" id="menu-title">Menu</span>
+                        <button class="btn-close" type="button"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close menu">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="detail.html" aria-current="page">Case Study</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
+
+                <div class="nav-actions d-flex gap-2">
+                    <button type="button" id="dark-mode"
+                        class="dark-mode-button"
+                        aria-pressed="false">
+                        Dark Mode
+                    </button>
+
+                    <span class="saved-badge" aria-live="polite">
+                        Saved: <span id="saved-count">0</span>
+                    </span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="detail-hero p-4 mt-4">
+            <h1>BOYNEXTDOOR Fan Page Website</h1>
+
+            <p class="lead">
+                A responsive fan website featuring member profiles,
+                music releases, and a visual timeline.
+            </p>
+
+            <a class="btn-solid theme-primary"
+                href="https://f-x01.github.io/found-next-door/"
+                target="_blank" rel="noopener">
+                Visit Website
+            </a>
+        </section>
+
+        <div class="row g-4 mt-4">
+
+            <article class="col-12 md:col-8">
+                <div class="detail-content p-4">
+
+                    <section>
+                        <h2>Project Overview</h2>
+
+                        <p>
+                            This project is a fan website dedicated to the
+                            K-pop group BOYNEXTDOOR. The website presents
+                            information about the members and their music
+                            through a simple and organized layout.
+                        </p>
+
+                        <div id="more-content" hidden>
+                            <p>
+                                The design focuses on visual consistency,
+                                clear navigation, and responsive layouts.
+                                Images and text are arranged to make the
+                                information easy to explore on both desktop
+                                and mobile devices.
+                            </p>
+                        </div>
+
+                        <button type="button"
+                            class="btn-solid theme-primary"
+                            id="read-more"
+                            aria-controls="more-content"
+                            aria-expanded="false">
+                            Read More
+                        </button>
+                    </section>
+
+                    <section class="mt-4">
+                        <h2>Project Features</h2>
+
+                        <div class="row g-4">
+
+                            <div class="col-12 md:col-6">
+                                <img src="images/Members Section.png"
+                                    class="w-100"
+                                    alt="Member profiles on the BOYNEXTDOOR fan website">
+
+                                <h3>Members Section</h3>
+
+                                <p>
+                                    Introduces the group members through
+                                    images and profile information.
+                                </p>
+                            </div>
+
+                            <div class="col-12 md:col-6">
+                                <img src="images/Timeline Section.png"
+                                    class="w-100"
+                                    alt="Music release timeline on the BOYNEXTDOOR fan website">
+
+                                <h3>Timeline Section</h3>
+
+                                <p>
+                                    Presents music releases and important
+                                    events in chronological order.
+                                </p>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <section class="mt-4">
+                        <h2>Design Process</h2>
+
+                        <div class="accordion">
+
+                            <details class="accordion-item" name="process">
+                                <summary class="accordion-header">
+                                    Planning and Design
+                                </summary>
+
+                                <div class="accordion-body">
+                                    <p>
+                                        Figma was used to plan the page
+                                        structure, colors, typography,
+                                        and responsive layouts.
+                                    </p>
+                                </div>
+                            </details>
+
+                            <details class="accordion-item" name="process">
+                                <summary class="accordion-header">
+                                    Development
+                                </summary>
+
+                                <div class="accordion-body">
+                                    <p>
+                                        The website was developed using
+                                        HTML and CSS to organize the
+                                        content and create responsive pages.
+                                    </p>
+                                </div>
+                            </details>
+
+                            <details class="accordion-item" name="process">
+                                <summary class="accordion-header">
+                                    Challenges
+                                </summary>
+
+                                <div class="accordion-body">
+                                    <p>
+                                        The main design challenge was
+                                        organizing images and information
+                                        for different screen sizes.
+                                    </p>
+                                </div>
+                            </details>
+
+                        </div>
+                    </section>
+
+                    <section class="mt-4">
+                        <h2>Results and Key Points</h2>
+
+                        <ul>
+                            <li>Responsive desktop and mobile layouts.</li>
+                            <li>Clear navigation and organized content.</li>
+                            <li>Consistent colors and typography.</li>
+                            <li>Visual presentation of member profiles and music.</li>
+                        </ul>
+                    </section>
+
+                </div>
+            </article>
+
+            <aside class="col-12 md:col-4">
+                <div class="project-details p-4">
+
+                    <h2>Project Details</h2>
+
+                    <ul>
+                        <li>Project: Fan Page Website</li>
+                        <li>Category: Web Design</li>
+                        <li>Year: 2026</li>
+                        <li>Creator: Ferni Xiao</li>
+                        <li>Platform: GitHub Pages</li>
+                    </ul>
+
+                    <h2>Tools Used</h2>
+
+                    <div class="tools-grid">
+                        <div>Figma</div>
+                        <div>HTML</div>
+                        <div>CSS</div>
+                        <div>VS Code</div>
+                    </div>
+
+                    <div class="mt-4">
+                        <a class="btn-solid theme-primary"
+                            href="index.html#projects">
+                            Back to Projects
+                        </a>
+                    </div>
+
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="container mt-4">
+        <div class="site-footer">
+            <p>&copy; 2026 Our Creative Portfolio</p>
+            <p>Contact Us: xxxxxxxxxx@mail.com</p>
+        </div>
+    </footer>
+
+</body>
+</html>
