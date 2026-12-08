@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Creative Portfolio</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="container">
+        <nav class="navbar md:navbar-expand site-navbar" aria-label="Main navigation">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    Our Creative Portfolio
+                </a>
+
+                <button class="btn-icon navbar-toggler" type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#site-menu"
+                    aria-controls="site-menu"
+                    aria-expanded="false"
+                    aria-label="Open menu">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end" id="site-menu" aria-labelledby="menu-title">
+                    <div class="drawer-header">
+                        <span class="drawer-title" id="menu-title">Menu</span>
+                        <button class="btn-close" type="button"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close menu">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="detail.html">Case Study</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
+
+                <div class="nav-actions d-flex gap-2">
+                    <button type="button" id="dark-mode"
+                        class="dark-mode-button"
+                        aria-pressed="false">
+                        Dark Mode
+                    </button>
+
+                    <span class="saved-badge" aria-live="polite">
+                        Saved: <span id="saved-count">0</span>
+                    </span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="row g-4 mt-4">
+            <section class="col-12 md:col-8">
+                <div class="hero p-4">
+                    <h1>Welcome To<br>OUR PORTFOLIO</h1>
+
+                    <p>
+                        We share an interest in photography, art, media,
+                        and digital design. Welcome to our creative space,
+                        where we showcase our projects, ideas, and experiences.
+                    </p>
+
+                    <a class="btn-solid theme-primary" href="#projects">
+                        View Our Projects
+                    </a>
+                </div>
+            </section>
+
+            <aside class="col-12 md:col-4">
+                <div class="about p-4">
+                    <h2>About Us</h2>
+
+                    <p>
+                        We are students at the University of Toronto
+                        Mississauga with interests in media, art, and
+                        digital design. This portfolio brings together
+                        our individual and collaborative projects,
+                        showing our different creative skills and experiences.
+                    </p>
+
+                    <h2>Quick Links</h2>
+
+                    <ul class="quick-links">
+                        <li><a href="#projects">Our Projects</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        <section class="projects mt-4" id="projects">
+            <h2>Our Projects</h2>
+
+            <div class="row g-4" id="project-list">
+            </div>
+        </section>
+    </main>
+
+    <footer class="container mt-4">
+        <div class="site-footer">
+            <p>&copy; 2026 Our Creative Portfolio</p>
+            <p>Contact Us: xxxxxxxxxx@mail.com</p>
+        </div>
+    </footer>
+</body>
+</html>
