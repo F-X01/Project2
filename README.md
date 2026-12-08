@@ -41,4 +41,6 @@ queries to support desktop, tablet, and mobile layouts.
 - Timeline Section: Screenshot of the fan page website.
 
 6.AI Acknowledgement
-We didn't use AI in this project.
+ChatGPT was used to assist with writing HTML, CSS, JavaScript,
+and documentation, as well as troubleshooting and organizing
+the website structure.
