@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Our Creative Portfolio</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="container">
+        <nav class="navbar md:navbar-expand site-navbar" aria-label="Main navigation">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    Our Creative Portfolio
+                </a>
+
+                <button class="btn-icon navbar-toggler" type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#site-menu"
+                    aria-controls="site-menu"
+                    aria-expanded="false"
+                    aria-label="Open menu">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end" id="site-menu" aria-labelledby="menu-title">
+                    <div class="drawer-header">
+                        <span class="drawer-title" id="menu-title">Menu</span>
+                        <button class="btn-close" type="button"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close menu">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="detail.html">Case Study</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="contact.html" aria-current="page">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
+
+                <div class="nav-actions d-flex gap-2">
+                    <button type="button" id="dark-mode"
+                        class="dark-mode-button"
+                        aria-pressed="false">
+                        Dark Mode
+                    </button>
+
+                    <span class="saved-badge" aria-live="polite">
+                        Saved: <span id="saved-count">0</span>
+                    </span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="contact-hero p-4 mt-4">
+            <h1>Contact Us</h1>
+
+            <p class="lead">
+                Feel free to contact us about our projects,
+                creative ideas, or potential collaborations.
+            </p>
+        </section>
+
+        <div class="row g-4 mt-4">
+
+            <section class="col-12 md:col-8">
+                <div class="contact-form p-4">
+
+                    <h2>Send Us a Message</h2>
+
+                    <form id="contact-form">
+
+                        <div class="row g-3">
+
+                            <div class="col-12 md:col-6">
+                                <div class="form-field">
+                                    <label for="first-name">First Name</label>
+                                    <input type="text"
+                                        class="form-control"
+                                        id="first-name"
+                                        name="first-name"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="col-12 md:col-6">
+                                <div class="form-field">
+                                    <label for="last-name">Last Name</label>
+                                    <input type="text"
+                                        class="form-control"
+                                        id="last-name"
+                                        name="last-name"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <div class="form-field">
+                                    <label for="email">Email Address</label>
+                                    <input type="email"
+                                        class="form-control"
+                                        id="email"
+                                        name="email"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <div class="form-field">
+                                    <label for="topic">Select a Topic</label>
+
+                                    <select class="form-select"
+                                        id="topic"
+                                        name="topic"
+                                        required>
+                                        <option value="">Choose a topic</option>
+                                        <option value="project">Project Inquiry</option>
+                                        <option value="collaboration">Collaboration</option>
+                                        <option value="feedback">Feedback</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <div class="form-field">
+                                    <label for="message">Your Message</label>
+
+                                    <textarea class="form-control"
+                                        id="message"
+                                        name="message"
+                                        rows="6"
+                                        maxlength="500"
+                                        aria-describedby="character-count"
+                                        required></textarea>
+
+                                    <p id="character-count" aria-live="polite">
+                                        0 / 500 characters
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input type="checkbox"
+                                        class="form-check-input"
+                                        id="consent"
+                                        name="consent"
+                                        required>
+
+                                    <label class="form-check-label" for="consent">
+                                        I agree to be contacted about my message.
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit"
+                                    class="btn-solid theme-primary">
+                                    Send Message
+                                </button>
+
+                                <p id="form-status" role="status"></p>
+                            </div>
+
+                        </div>
+
+                    </form>
+                </div>
+            </section>
+
+            <aside class="col-12 md:col-4">
+                <div class="contact-info p-4">
+
+                    <h2>Contact Information</h2>
+
+                    <p>Our Creative Portfolio</p>
+
+                    <p>University of Toronto Mississauga</p>
+
+                    <p>Email: xxxxxxxxxx@mail.com</p>
+
+                    <h2>Quick Links</h2>
+
+                    <ul class="quick-links">
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="index.html#projects">Our Projects</a>
+                        </li>
+                        <li>
+                            <a href="detail.html">Case Study</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="container mt-4">
+        <div class="site-footer">
+            <p>&copy; 2026 Our Creative Portfolio</p>
+            <p>Contact Us: xxxxxxxxxx@mail.com</p>
+        </div>
+    </footer>
+
+</body>
+</html>
