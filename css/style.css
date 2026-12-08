@@ -1,0 +1,382 @@
+:root {
+    --primary-color: #48675A;
+    --secondary-color: #E4DFF0;
+    --background-color: #F3F5EF;
+    --header-color: #D7E2D2;
+    --hero-color: #DCE8EB;
+    --card-color: #FAFBF7;
+    --footer-color: #EDDEE1;
+    --text-color: #2E4038;
+    --border-color: #A8BBAA;
+    --button-text: #FFFFFF;
+
+    --spacing: 20px;
+    --radius: 12px;
+
+    --bs-primary: #48675A;
+    --bs-primary-rgb: 72, 103, 90;
+}
+
+[data-bs-theme="dark"] {
+    --primary-color: #48675A;
+    --secondary-color: #353343;
+    --background-color: #202923;
+    --header-color: #303F35;
+    --hero-color: #304249;
+    --card-color: #2B3730;
+    --footer-color: #40363B;
+    --text-color: #F3F5EF;
+    --border-color: #84998B;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1320px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+a {
+    color: var(--text-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.site-navbar {
+    background-color: var(--header-color);
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-top: 20px;
+}
+
+.navbar-brand {
+    color: var(--text-color);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: var(--text-color);
+}
+
+.nav-link.active {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.drawer {
+    background-color: var(--header-color);
+    color: var(--text-color);
+}
+
+.nav-actions {
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.dark-mode-button {
+    background-color: transparent;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.saved-badge {
+    background-color: var(--primary-color);
+    color: var(--button-text);
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+.hero {
+    background-color: var(--hero-color);
+    border-radius: var(--radius);
+    height: 100%;
+    min-height: 300px;
+}
+
+.about {
+    background-color: var(--secondary-color);
+    border-radius: var(--radius);
+    height: 100%;
+}
+
+.quick-links {
+    padding-left: 20px;
+}
+
+.quick-links li {
+    margin-bottom: 8px;
+}
+
+.btn-solid.theme-primary {
+    background-color: var(--primary-color);
+    color: var(--button-text);
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-solid.theme-primary:hover {
+    background-color: #395448;
+    color: #FFFFFF;
+}
+
+.projects {
+    margin-bottom: var(--spacing);
+}
+
+.card {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    height: 100%;
+    padding: 16px;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-body {
+    padding: 16px 0 0;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.card-category {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card-text {
+    font-size: 16px;
+    min-height: 80px;
+}
+
+.card .btn-solid {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.save-button {
+    width: 100%;
+    background-color: transparent;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.save-button.saved {
+    background-color: var(--primary-color);
+    color: var(--button-text);
+}
+
+.detail-hero,
+.contact-hero {
+    background-color: var(--hero-color);
+    border-radius: var(--radius);
+}
+
+.detail-content,
+.contact-form {
+    background-color: var(--card-color);
+    border-radius: var(--radius);
+    height: 100%;
+}
+
+.detail-content img {
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.project-details,
+.contact-info {
+    background-color: var(--secondary-color);
+    border-radius: var(--radius);
+}
+
+.project-details li {
+    margin-bottom: 10px;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.tools-grid div {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+}
+
+.accordion-item {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.accordion-header {
+    padding: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.accordion-body {
+    padding: 12px;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    width: 100%;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+#character-count {
+    font-size: 14px;
+    text-align: right;
+    margin-top: 8px;
+}
+
+#form-status {
+    margin-top: 12px;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    background-color: var(--footer-color);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--text-color);
+    outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .nav-actions {
+        width: 100%;
+        justify-content: flex-end;
+        margin-top: 12px;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+    .card-text {
+        min-height: auto;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
